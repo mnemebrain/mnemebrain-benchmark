@@ -14,8 +14,8 @@ dependencies = [
 
 [project.optional-dependencies]
 mnemebrain = ["mnemebrain>=1.0.0a1"]
-mnemebrain-lite = ["mnemebrain-lite>=0.1.0a1"]
-embeddings = ["sentence-transformers>=2.2,<4.0"]
+mnemebrain-lite = ["mnemebrain-lite>=0.2.0a1"]
+embeddings = ["sentence-transformers>=5.0,<6.0", "transformers>=5.10"]
 mem0 = ["mem0ai>=0.1,<2.0"]
 openai = ["openai>=1.0,<3.0"]
 all = ["mnemebrain-benchmark[mnemebrain,mnemebrain-lite,embeddings,mem0,openai]"]
